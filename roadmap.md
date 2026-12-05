@@ -14,3 +14,7 @@
 - [x] Align About, Approach, Résumé, Contact, footer, metadata, and AI-readable content.
 - [x] Regenerate the résumé PDF with factual titles and FDE as the operating model.
 - [x] Verify key pages on desktop and mobile with no runtime errors.
+
+- [ ] Tailor the homepage, role matcher, skills index, and metadata to the Senior Forward Deployed Engineer job description.
+- [ ] Keep IDP, platform, container, and AI-coding-tool claims limited to confirmed experience.
+- [ ] Run focused rule tests and verify the new role-fit experience on desktop and mobile.

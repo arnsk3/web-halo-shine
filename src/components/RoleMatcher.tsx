@@ -5,9 +5,9 @@ import { supabase } from "@/integrations/supabase/client";
 
 type Match = { id: string; title: string; url: string; why: string; evidence: string[]; relevance: "high" | "medium"; inHouseLab: boolean; category: string };
 const EXAMPLES = [
+  "Senior Forward Deployed Engineer migrating enterprise capabilities into an internal developer platform with AI agents and automation",
   "Forward-deployed engineer embedding AI into clinical workflows at hospitals",
   "Accessibility lead for a federal platform with Section 508 requirements",
-  "AI governance and human-oversight design for a regulated bank",
 ];
 
 export default function RoleMatcher() {

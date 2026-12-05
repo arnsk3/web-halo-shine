@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import SectionIndex from "./SectionIndex";
 import RoleMatcher from "./RoleMatcher";
+import SeniorFdeRoleFit from "./SeniorFdeRoleFit";
 import imgSsa from "@/assets/case-ssa.jpg";
 import imgBbh from "@/assets/case-bestbuy.jpg";
 import imgLumen from "@/assets/case-lumen.jpg";
@@ -68,7 +69,7 @@ function Loop() {
   return (
     <section id="the-loop" aria-labelledby="loop-heading" className="bg-[rgb(var(--c-tint-50))] py-14">
       <div className={WRAP}>
-        <SectionIndex n="05" label="FDE Approach" />
+        <SectionIndex n="06" label="FDE Approach" />
         <h2 id="loop-heading" className="font-display text-3xl font-bold text-[rgb(var(--c-ink))]">How I work across the FDE lifecycle</h2>
         <p className="mt-2 max-w-3xl text-[rgb(var(--c-copy))]">Each stage shows where it is evidenced. Stages marked “Lab only” are an approach I demonstrate in self-directed work, not an established client achievement.</p>
         <div role="tablist" aria-label="Delivery stages" className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-0">
@@ -222,7 +223,8 @@ export default function EnterpriseHome() {
               <h1 className="max-w-4xl font-display text-4xl font-bold leading-tight sm:text-5xl">Forward-Deployed AI Product Engineer for complex, regulated workflows</h1>
               <p className="mt-6 max-w-3xl text-lg font-bold sm:text-xl">I make enterprise AI adoptable in regulated, high-consequence environments.</p>
               <p className="mt-3 max-w-3xl text-base leading-relaxed sm:text-lg">I work with enterprise teams to turn operational problems into AI systems that fit real workflows. I bring experience in enterprise UX, accessibility, and Human Factors to discovery, prototyping, integration, evaluation, and deployment—so solutions are usable and operationally ready, not just technically plausible.</p>
-              <div className="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#senior-fde-fit" className="mt-5 inline-flex min-h-11 w-fit items-center rounded-full border border-[rgb(var(--c-accent-on-dark)/0.5)] px-4 text-sm font-semibold text-[rgb(var(--c-paper))] hover:bg-[rgb(var(--c-primary))]">Role focus: Senior Forward Deployed Engineer · Enterprise Platforms & AI Transformation</a>
+              <div className="mt-5 flex flex-wrap items-center gap-3">
                 <a href="#ssa-case" className="inline-flex min-h-11 items-center rounded-md bg-[rgb(var(--c-paper))] px-6 font-semibold text-[rgb(var(--c-primary))] hover:bg-[rgb(var(--c-tint-100))]">View my work</a>
                 <a href="/Senthil_Nagappan_Resume.pdf" download className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[rgb(var(--c-accent-on-dark))] px-6 font-semibold hover:bg-[rgb(var(--c-primary))]"><Download aria-hidden="true" className="h-4 w-4" />Download résumé (PDF)</a>
                 <a href="#hire-cta" className="inline-flex min-h-11 items-center gap-2 px-2 font-semibold underline underline-offset-4"><Mail aria-hidden="true" className="h-4 w-4" />Contact me</a>
@@ -257,11 +259,12 @@ export default function EnterpriseHome() {
       </section>
 
       <RoleMatcher />
+      <SeniorFdeRoleFit />
 
       <div className={`${WRAP} bg-[rgb(var(--c-paper))] pt-10`}><Divider label="Shipped Client Work" /></div>
 
       {/* 3. SSA */}
-      <CaseBlock id="ssa-case" n="02" label="Implementation case study" org="SSA / Leidos" title="Federal accessibility automation in CI/CD"
+      <CaseBlock id="ssa-case" n="03" label="Implementation case study" org="SSA / Leidos" title="Federal accessibility automation in CI/CD"
         problem="Accessibility defects on a federal platform were found late, by manual audit, and kept recurring."
         built="As product owner, I led the introduction of AI-assisted accessibility validation as a CI/CD release gate — defining the human-in-the-loop review workflow and gate criteria with engineering, who integrated it — and personally traced defect clustering to 8 reused components."
         outcome="65% of defects traced to 8 components; ~30% manual-audit reduction; $1.5M+ estimated annual savings."
@@ -269,7 +272,7 @@ export default function EnterpriseHome() {
         img={imgSsa} flow={["Code commit", "Automated accessibility checks", "AI-assisted triage", "Human review (approve / fix)", "Component-level remediation", "Release gate"]} />
 
       {/* 4. Best Buy Health */}
-      <CaseBlock id="bbh-case" n="03" label="Regulated-domain · Human Factors" org="Best Buy Health" title="Connected-device Human Factors validation"
+      <CaseBlock id="bbh-case" n="04" label="Regulated-domain · Human Factors" org="Best Buy Health" title="Connected-device Human Factors validation"
         problem="Patients setting up connected medical devices were dropping off, and the companion experience had to meet FDA 510(k) human-factors expectations."
         built="I led Human Factors validation and designed the companion experiences — task analysis, use-related risk assessment, and usability testing."
         outcome="30–40% drop-off reduction across experiences used by 1M+ patients."
@@ -280,7 +283,7 @@ export default function EnterpriseHome() {
       <section id="projects" aria-labelledby="projects-heading" className="bg-[rgb(var(--c-tint-50))] py-14">
         <div className={WRAP}>
           <Divider label="AI Product Lab — Concepts & Builds" />
-          <SectionIndex n="04" label="AI Product Lab" />
+          <SectionIndex n="05" label="AI Product Lab" />
           <h2 id="projects-heading" className="font-display text-3xl font-bold text-[rgb(var(--c-ink))]">Self-directed AI builds, led by Lumen</h2>
           <p className="mt-2 max-w-3xl text-[rgb(var(--c-copy))]">These are my own projects — not client work and not production deployments, with no customers or adoption claimed. Each shows what I personally built, what it demonstrates, and its current status.</p>
           <ul className="mt-8 grid list-none gap-6 p-0 lg:grid-cols-3">
@@ -346,7 +349,7 @@ export default function EnterpriseHome() {
       <section id="accessibility-statement" aria-labelledby="a11y-heading" className="bg-[rgb(var(--c-paper))] py-14">
         <div className={`${WRAP} grid gap-8 lg:grid-cols-2`}>
           <div>
-            <SectionIndex n="06" label="Accessibility statement" />
+            <SectionIndex n="07" label="Accessibility statement" />
             <h2 id="a11y-heading" className="font-display text-3xl font-bold text-[rgb(var(--c-ink))]">This site is part of my evidence</h2>
             <p className="mt-4 text-[rgb(var(--c-copy))]">I build this site targeting <strong>WCAG 2.2 Level AA</strong>. Checks completed: automated axe-core scans on all 18 pages at desktop and 320px widths; keyboard-only navigation, 200% text zoom with increased spacing, and reduced-motion settings on the homepage, About, case studies and dialogs. This is not a formal conformance assessment. Testing with real screen readers (NVDA, JAWS, VoiceOver) has not been done yet.</p>
             <ul className="mt-4 grid list-none gap-2 p-0 text-sm text-[rgb(var(--c-ink))] sm:grid-cols-2">
@@ -374,7 +377,7 @@ export default function EnterpriseHome() {
       <section id="experience" aria-labelledby="exp-heading" className="bg-[rgb(var(--c-tint-50))] py-14">
         <div className={`${WRAP} grid gap-10 lg:grid-cols-2`}>
           <div>
-            <SectionIndex n="07" label="Leadership & secondary work" />
+            <SectionIndex n="08" label="Leadership & secondary work" />
             <h2 id="exp-heading" className="font-display text-3xl font-bold text-[rgb(var(--c-ink))]">Supporting experience</h2>
             <img src={imgLeader} alt="Leading a cross-functional enterprise team session" loading="lazy" className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
             <ol className="mt-8 list-none border-l-2 border-[rgb(var(--c-primary)/0.3)] p-0 pl-6">
@@ -408,12 +411,12 @@ export default function EnterpriseHome() {
       <section id="hire-cta" aria-labelledby="cta-heading" className="relative isolate overflow-hidden bg-[rgb(var(--c-hero-dark))] py-14 text-[rgb(var(--c-paper))]">
         <NodeMotif className="text-[rgb(var(--c-accent-on-dark))]" />
         <div className={`${WRAP} relative`}>
-          <SectionIndex n="08" label="Contact" tone="dark" />
-          <h2 id="cta-heading" className="font-display text-3xl font-bold">Hiring for an FDE or AI systems role?</h2>
-          <p className="mt-3 max-w-3xl">I'm pursuing Forward-Deployed AI, AI Systems, and customer-facing enterprise AI roles in regulated or operationally complex domains.</p>
+          <SectionIndex n="09" label="Contact" tone="dark" />
+          <h2 id="cta-heading" className="font-display text-3xl font-bold">Hiring for a Senior FDE or enterprise AI platform role?</h2>
+          <p className="mt-3 max-w-3xl">I'm pursuing Senior Forward Deployed Engineer, Forward-Deployed AI, and AI systems opportunities involving enterprise platform transformation, intelligent automation, and complex operational workflows.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="#ssa-case" className="inline-flex min-h-11 items-center rounded-md bg-[rgb(var(--c-paper))] px-6 font-semibold text-[rgb(var(--c-primary))]">Read the SSA accessibility-automation case study</a>
-            <a href="mailto:arnsk3@gmail.com?subject=Customer-facing%20AI%20deployment%20challenge" className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[rgb(var(--c-accent-on-dark))] px-6 font-semibold"><Mail aria-hidden="true" className="h-4 w-4" />Contact me about a customer-facing AI deployment challenge</a>
+            <a href="mailto:arnsk3@gmail.com?subject=Senior%20FDE%20%2F%20enterprise%20AI%20platform%20opportunity" className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[rgb(var(--c-accent-on-dark))] px-6 font-semibold"><Mail aria-hidden="true" className="h-4 w-4" />Contact me about a customer-facing AI deployment challenge</a>
             <a href="/Senthil_Nagappan_Resume.pdf" download className="inline-flex min-h-11 items-center gap-2 px-2 font-semibold underline underline-offset-4"><Download aria-hidden="true" className="h-4 w-4" />Download résumé (PDF)</a>
             <a href="https://www.linkedin.com/in/senthil-nagappan" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 px-2 font-semibold underline underline-offset-4"><Linkedin aria-hidden="true" className="h-4 w-4" />LinkedIn profile<span className="sr-only"> (opens in new tab)</span></a>
           </div>

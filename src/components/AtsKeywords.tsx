@@ -40,6 +40,22 @@ const GROUPS: { h: string; items: string[] }[] = [
     ],
   },
   {
+    h: "Enterprise platform & software delivery · evidence-qualified",
+    items: [
+      "Enterprise platform transformation — target role focus",
+      "Application lifecycle ownership — client delivery + self-directed builds",
+      "Full-stack AI application development — self-directed",
+      "React / TypeScript — self-hosted prototype",
+      "Python / RAG — Lumen in build",
+      "AI-assisted accessibility validation — SSA client work",
+      "AI agents & intelligent automation — Lab concepts / in build",
+      "AWS GovCloud migration leadership — SAMHSA client work",
+      "Git workflows & code reviews",
+      "User-story acceptance criteria & backlog prioritization — SSA client work",
+      "Technical troubleshooting & post-release stabilization — client work",
+    ],
+  },
+  {
     h: "Systems & integration",
     items: [
       "System design",

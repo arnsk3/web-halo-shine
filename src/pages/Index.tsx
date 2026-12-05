@@ -7242,7 +7242,7 @@ function Footer({
 }
 
 const PAGE_TITLES: Record<PageId, string> = {
-  home: "Senthil Nagappan — Forward-Deployed AI Product Engineer | Human-Centered AI, Accessibility, Human Factors",
+  home: "Senthil Nagappan — Forward-Deployed AI Product Engineer | Enterprise Platforms & AI",
   brand: "Brand Identity & Visual Systems — Senthil Nagappan",
   about: "About — Senthil Nagappan",
   approach: "Approach — Senthil Nagappan",
@@ -7258,7 +7258,7 @@ const PAGE_TITLES: Record<PageId, string> = {
 };
 
 const PAGE_DESCRIPTIONS: Record<PageId, string> = {
-  home: "Senthil Nagappan — Forward-Deployed AI Product Engineer. I embed with customers, find what's actually broken, build it, integrate it into their pipeline, and prove the outcome in regulated production.",
+  home: "Senthil Nagappan — AI-first Forward-Deployed AI Product Engineer for enterprise platforms, AI applications, workflow modernization, and complex regulated environments. Explore verified role fit for Senior Forward Deployed Engineer opportunities.",
   brand: "Design systems & brand-consistent visual systems by Senthil Nagappan — shared components, design tokens, and on-brand UI that scale across consumer, healthcare, and enterprise products.",
 
   about: "About Senthil Nagappan — a forward-deployed AI experience and human systems leader with 18+ years across regulated environments.",
