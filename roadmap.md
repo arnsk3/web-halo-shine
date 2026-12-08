@@ -21,3 +21,5 @@
 - [x] Add confirmed Claude Code, GitHub Copilot, and OpenAI Codex working-software experience without adding Cursor or overstating proficiency.
 - [x] Add confirmed hands-on Docker experience while keeping Kubernetes unclaimed.
 - [x] Run focused rule tests and verify the new role-fit experience on desktop and mobile.
+
+- [ ] Replace the Lumen concept illustration with a real screenshot of the running app (blocked: waiting on the owner to supply the capture; swap LUMEN_VISUAL in src/lib/lumen.ts).
