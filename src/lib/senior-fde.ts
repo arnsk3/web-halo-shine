@@ -4,7 +4,7 @@ export const SENIOR_FDE_ROLE = {
   note: "Target role — not a previous job title.",
 };
 
-export type FitStatus = "client" | "self-directed" | "not-claimed";
+export type FitStatus = "client" | "confirmed" | "self-directed" | "not-claimed";
 
 export type RoleFitItem = {
   id: string;
@@ -73,25 +73,39 @@ export const SENIOR_FDE_FIT: RoleFitItem[] = [
     href: "/about",
   },
   {
-    id: "idp-platform-migration",
-    requirement: "Slack / Grafana / ServiceNow migration into a centralized IDP",
-    evidence: "The portfolio does not currently show a Slack, Grafana, or ServiceNow capability migration into an Internal Developer Platform. This remains a role requirement to discuss, not an experience claim.",
-    source: "No direct IDP migration case published",
+    id: "internal-developer-platforms",
+    requirement: "Internal Developer Platforms (IDP)",
+    evidence: "I have personally built or migrated capabilities into a centralized Internal Developer Platform. The client, project context, and production outcomes are not stated here because those details have not been supplied.",
+    source: "Confirmed hands-on experience; detailed case study not yet published",
+    status: "confirmed",
+  },
+  {
+    id: "named-platform-migration",
+    requirement: "Slack / Grafana / ServiceNow capability migration",
+    evidence: "Hands-on IDP experience is confirmed, but no Slack, Grafana, or ServiceNow capability migration is claimed. Those named platforms remain requirements to discuss separately.",
+    source: "No named-platform migration case published",
     status: "not-claimed",
   },
   {
-    id: "containers-orchestration",
-    requirement: "Docker & Kubernetes",
-    evidence: "AWS GovCloud migration leadership is shown under SAMHSA; hands-on Docker or Kubernetes engineering is not claimed here.",
-    source: "No hands-on container case published",
+    id: "docker",
+    requirement: "Docker containerization",
+    evidence: "I have hands-on Docker experience. No client, project scale, or production outcome is attributed here because those details were not supplied.",
+    source: "Confirmed hands-on experience; detailed case study not yet published",
+    status: "confirmed",
+  },
+  {
+    id: "kubernetes",
+    requirement: "Kubernetes orchestration",
+    evidence: "Docker experience is confirmed; hands-on Kubernetes engineering is not claimed here. AWS GovCloud migration leadership under SAMHSA is not presented as Kubernetes experience.",
+    source: "No hands-on Kubernetes case published",
     status: "not-claimed",
   },
   {
     id: "ai-coding-tools",
-    requirement: "Advanced AI-assisted software development tools",
-    evidence: "Specific Claude Code, Cursor, GitHub Copilot, or OpenAI Codex proficiency is not claimed until tool-level experience is confirmed.",
-    source: "Tool-specific evidence pending confirmation",
-    status: "not-claimed",
+    requirement: "AI-assisted software development tools",
+    evidence: "I have personally used Claude Code, GitHub Copilot, and OpenAI Codex to build working software. This confirms hands-on use, not a claim of advanced proficiency in every tool; Cursor is not listed because it was not confirmed.",
+    source: "Confirmed working-software use; no client attribution implied",
+    status: "confirmed",
   },
 ];
 

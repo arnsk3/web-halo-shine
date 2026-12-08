@@ -15,6 +15,9 @@
 - [x] Regenerate the résumé PDF with factual titles and FDE as the operating model.
 - [x] Verify key pages on desktop and mobile with no runtime errors.
 
-- [ ] Tailor the homepage, role matcher, skills index, and metadata to the Senior Forward Deployed Engineer job description.
-- [ ] Keep IDP, platform, container, and AI-coding-tool claims limited to confirmed experience.
-- [ ] Run focused rule tests and verify the new role-fit experience on desktop and mobile.
+- [x] Tailor the homepage, role matcher, skills index, and metadata to the Senior Forward Deployed Engineer job description.
+- [x] Keep IDP, platform, container, and AI-coding-tool claims limited to confirmed experience.
+- [x] Incorporate confirmed hands-on IDP experience without inferring an unnamed client, project, or outcome.
+- [x] Add confirmed Claude Code, GitHub Copilot, and OpenAI Codex working-software experience without adding Cursor or overstating proficiency.
+- [x] Add confirmed hands-on Docker experience while keeping Kubernetes unclaimed.
+- [x] Run focused rule tests and verify the new role-fit experience on desktop and mobile.

@@ -28,6 +28,7 @@ const HIGHLIGHT_ICONS = [Users, Cloud, Bot];
 
 const STATUS_LABEL: Record<FitStatus, string> = {
   client: "Client evidence",
+  confirmed: "Confirmed experience",
   "self-directed": "Self-directed evidence",
   "not-claimed": "Not claimed",
 };
@@ -35,6 +36,7 @@ const STATUS_LABEL: Record<FitStatus, string> = {
 function StatusBadge({ status }: { status: FitStatus }) {
   const styles = {
     client: "border-[rgb(var(--c-success-line))] bg-[rgb(var(--c-success-bg))] text-[rgb(var(--c-success))]",
+    confirmed: "border-[rgb(var(--c-info-line))] bg-[rgb(var(--c-info-bg))] text-[rgb(var(--c-info))]",
     "self-directed": "border-dashed border-[rgb(var(--c-info-line))] bg-[rgb(var(--c-info-bg))] text-[rgb(var(--c-info))]",
     "not-claimed": "border-[rgb(var(--c-warn-line))] bg-[rgb(var(--c-warn-bg))] text-[rgb(var(--c-warn))]",
   }[status];
@@ -50,13 +52,18 @@ export default function SeniorFdeRoleFit() {
           <div>
             <p className="font-mono text-xs font-bold uppercase tracking-widest text-[rgb(var(--c-accent-on-light))]">Role target · AI-first enterprise delivery</p>
             <h2 id="senior-fde-heading" className="mt-3 max-w-4xl font-display text-3xl font-bold leading-tight text-[rgb(var(--c-ink))] sm:text-4xl">From ambiguous enterprise requirements to working, supportable solutions</h2>
-            <p className="mt-4 max-w-3xl text-[rgb(var(--c-copy))]">A requirement-by-requirement match for <strong className="text-[rgb(var(--c-ink))]">{SENIOR_FDE_ROLE.title}</strong> in {SENIOR_FDE_ROLE.domain}. Evidence is separated into client work, self-directed builds, and requirements I do not claim.</p>
+            <p className="mt-4 max-w-3xl text-[rgb(var(--c-copy))]">A requirement-by-requirement match for <strong className="text-[rgb(var(--c-ink))]">{SENIOR_FDE_ROLE.title}</strong> in {SENIOR_FDE_ROLE.domain}. Evidence is separated into client work, confirmed hands-on experience, self-directed builds, and requirements I do not claim.</p>
           </div>
           <div className="rounded-2xl border-l-4 border-[rgb(var(--c-primary))] bg-[rgb(var(--c-tint-50))] p-5">
             <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[rgb(var(--c-accent-on-light))]">Targeting</p>
             <p className="mt-2 font-display text-xl font-bold text-[rgb(var(--c-ink))]">{SENIOR_FDE_ROLE.title}</p>
             <p className="mt-1 text-sm text-[rgb(var(--c-copy))]">{SENIOR_FDE_ROLE.domain}</p>
             <p className="mt-3 text-xs italic text-[rgb(var(--c-copy))]">{SENIOR_FDE_ROLE.note}</p>
+            <div className="mt-3 border-t border-[rgb(var(--c-line))] pt-3 text-xs text-[rgb(var(--c-ink))]">
+              <p className="font-semibold">Confirmed hands-on IDP experience · project details not yet published</p>
+              <p className="mt-2"><strong>AI coding tools:</strong> Claude Code · GitHub Copilot · OpenAI Codex</p>
+              <p className="mt-2"><strong>Deployment tools:</strong> Docker</p>
+            </div>
           </div>
         </div>
 
@@ -103,7 +110,7 @@ export default function SeniorFdeRoleFit() {
 
         <details className="group mt-8 overflow-hidden rounded-2xl border border-[rgb(var(--c-line))] bg-[rgb(var(--c-tint-50))]">
           <summary className="flex min-h-16 cursor-pointer items-center justify-between gap-4 px-5 py-4 font-display font-bold text-[rgb(var(--c-ink))] focus:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--c-primary))] focus-visible:ring-inset sm:px-6">
-            <span>Open the complete role-to-evidence map <span className="ml-2 font-sans text-sm font-normal text-[rgb(var(--c-copy))]">10 requirements, including explicit gaps</span></span>
+            <span>Open the complete role-to-evidence map <span className="ml-2 font-sans text-sm font-normal text-[rgb(var(--c-copy))]">{SENIOR_FDE_FIT.length} requirements, including explicit gaps</span></span>
             <ChevronDown aria-hidden="true" className="h-5 w-5 shrink-0 transition-transform group-open:rotate-180 motion-reduce:transition-none" />
           </summary>
           <ul className="list-none divide-y divide-[rgb(var(--c-line))] border-t border-[rgb(var(--c-line))] p-0">
