@@ -219,11 +219,19 @@ export default function EnterpriseHome() {
         <div className={`${WRAP} relative py-14 sm:py-20`}>
           <div className="grid items-center gap-10 lg:grid-cols-[3fr_2fr]">
             <div>
-              <p className="mb-4 font-mono text-xs font-semibold uppercase tracking-widest text-[rgb(var(--c-accent-on-dark))]">Senthil Nagappan · Forward-Deployed AI Product Engineer</p>
-              <h1 className="max-w-4xl font-display text-4xl font-bold leading-tight sm:text-5xl">Forward-Deployed AI Product Engineer for complex, regulated workflows</h1>
+              <p className="mb-4 font-mono text-xs font-semibold uppercase tracking-widest text-[rgb(var(--c-accent-on-dark))]">Senthil Nagappan · Enterprise UX, Human Factors & Forward-Deployed AI</p>
+              <h1 className="max-w-4xl font-display text-4xl font-bold leading-tight sm:text-5xl">I make enterprise AI usable, accessible, and adoptable in regulated environments.</h1>
               <p className="mt-6 max-w-3xl text-lg font-bold sm:text-xl">I make enterprise AI adoptable in regulated, high-consequence environments.</p>
               <p className="mt-3 max-w-3xl text-base leading-relaxed sm:text-lg">I work with enterprise teams to turn operational problems into AI systems that fit real workflows. I bring experience in enterprise UX, accessibility, and Human Factors to discovery, prototyping, integration, evaluation, and deployment—so solutions are usable and operationally ready, not just technically plausible.</p>
-              <a href="#senior-fde-fit" className="mt-5 inline-flex min-h-11 w-fit items-center rounded-full border border-[rgb(var(--c-accent-on-dark)/0.5)] px-4 text-sm font-semibold text-[rgb(var(--c-paper))] hover:bg-[rgb(var(--c-primary))]">Role focus: Senior Forward Deployed Engineer · Enterprise Platforms & AI Transformation</a>
+              <div className="mt-5">
+                <p id="what-i-do-label" className="font-mono text-xs font-semibold uppercase tracking-widest text-[rgb(var(--c-accent-on-dark))]">What I do</p>
+                <ul aria-labelledby="what-i-do-label" className="mt-2 flex list-none flex-wrap gap-2 p-0">
+                  {["Experience Design & UX Strategy", "UX Research & Human Factors", "Accessibility (WCAG / 508)", "AI & Agentic Experiences", "Forward-Deployed AI Delivery"].map((item) => (
+                    <li key={item} className="rounded-full border border-[rgb(var(--c-accent-on-dark)/0.5)] px-3 py-1 text-xs font-semibold text-[rgb(var(--c-paper))]">{item}</li>
+                  ))}
+                </ul>
+              </div>
+              <a href="#senior-fde-fit" className="mt-5 inline-flex min-h-11 w-fit items-center rounded-full border border-[rgb(var(--c-accent-on-dark)/0.5)] px-4 text-sm font-semibold text-[rgb(var(--c-paper))] hover:bg-[rgb(var(--c-primary))]">Role focus: Senior Experience / UX Lead · Forward-Deployed AI Engineer · Enterprise Platforms & AI</a>
               <div className="mt-5 flex flex-wrap items-center gap-3">
                 <a href="#ssa-case" className="inline-flex min-h-11 items-center rounded-md bg-[rgb(var(--c-paper))] px-6 font-semibold text-[rgb(var(--c-primary))] hover:bg-[rgb(var(--c-tint-100))]">View my work</a>
                 <a href="/Senthil_Nagappan_Resume.pdf" download className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[rgb(var(--c-accent-on-dark))] px-6 font-semibold hover:bg-[rgb(var(--c-primary))]"><Download aria-hidden="true" className="h-4 w-4" />Download résumé (PDF)</a>
@@ -412,8 +420,8 @@ export default function EnterpriseHome() {
         <NodeMotif className="text-[rgb(var(--c-accent-on-dark))]" />
         <div className={`${WRAP} relative`}>
           <SectionIndex n="09" label="Contact" tone="dark" />
-          <h2 id="cta-heading" className="font-display text-3xl font-bold">Hiring for a Senior FDE or enterprise AI platform role?</h2>
-          <p className="mt-3 max-w-3xl">I'm pursuing Senior Forward Deployed Engineer, Forward-Deployed AI, and AI systems opportunities involving enterprise platform transformation, intelligent automation, and complex operational workflows.</p>
+          <h2 id="cta-heading" className="font-display text-3xl font-bold">Hiring for a senior UX, Experience, or Forward-Deployed AI role?</h2>
+          <p className="mt-3 max-w-3xl">I'm pursuing senior Experience Design / UX, Forward-Deployed AI, UX Research, and AI governance roles involving enterprise platforms, AI adoption, accessibility, and complex operational workflows.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="#ssa-case" className="inline-flex min-h-11 items-center rounded-md bg-[rgb(var(--c-paper))] px-6 font-semibold text-[rgb(var(--c-primary))]">Read the SSA accessibility-automation case study</a>
             <a href="mailto:arnsk3@gmail.com?subject=Senior%20FDE%20%2F%20enterprise%20AI%20platform%20opportunity" className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[rgb(var(--c-accent-on-dark))] px-6 font-semibold"><Mail aria-hidden="true" className="h-4 w-4" />Contact me about a customer-facing AI deployment challenge</a>
