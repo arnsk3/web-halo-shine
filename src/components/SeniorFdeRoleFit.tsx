@@ -52,7 +52,7 @@ export default function SeniorFdeRoleFit() {
           <div>
             <p className="font-mono text-xs font-bold uppercase tracking-widest text-[rgb(var(--c-accent-on-light))]">Role target · AI-first enterprise delivery</p>
             <h2 id="senior-fde-heading" className="mt-3 max-w-4xl font-display text-3xl font-bold leading-tight text-[rgb(var(--c-ink))] sm:text-4xl">From ambiguous enterprise requirements to working, supportable solutions</h2>
-            <p className="mt-4 max-w-3xl text-[rgb(var(--c-copy))]">A requirement-by-requirement match for <strong className="text-[rgb(var(--c-ink))]">{SENIOR_FDE_ROLE.title}</strong> in {SENIOR_FDE_ROLE.domain}. The same evidence — discovery, research, accessibility, prototyping, evaluation, and deployment — also maps directly to senior Experience Design, UX Research, and AI governance roles. Evidence is separated into client work, confirmed hands-on experience, self-directed builds, and requirements I do not claim.</p>
+            <p className="mt-4 max-w-3xl text-[rgb(var(--c-copy))]">A requirement-by-requirement match for <strong className="text-[rgb(var(--c-ink))]">{SENIOR_FDE_ROLE.title}</strong> in {SENIOR_FDE_ROLE.domain}. Evidence is separated into client work, confirmed hands-on experience, self-directed builds, and requirements I do not claim.</p>
           </div>
           <div className="rounded-2xl border-l-4 border-[rgb(var(--c-primary))] bg-[rgb(var(--c-tint-50))] p-5">
             <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[rgb(var(--c-accent-on-light))]">Targeting</p>

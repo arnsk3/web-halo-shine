@@ -7175,7 +7175,7 @@ function Footer({
         <div>
           <p className="font-bold text-[rgb(var(--c-paper))] text-sm">Senthil Nagappan</p>
           <p className="text-[rgb(var(--c-paper))] text-xs mt-1">
-             Enterprise UX, Human Factors & Forward-Deployed AI
+             Forward-Deployed AI Product Engineer
           </p>
           <ul className="flex flex-wrap gap-4 list-none p-0 m-0 mt-3">
             <li>

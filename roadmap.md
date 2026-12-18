@@ -22,7 +22,4 @@
 - [x] Add confirmed hands-on Docker experience while keeping Kubernetes unclaimed.
 - [x] Run focused rule tests and verify the new role-fit experience on desktop and mobile.
 
-- [x] Broaden the homepage framing for senior UX, Experience, research, AI governance, and FDE roles without changing evidence claims.
-- [x] Verify the revised hero, role matcher examples, role-fit introduction, contact wording, and footer on desktop and mobile.
-
 - [ ] Replace the Lumen concept illustration with a real screenshot of the running app (blocked: waiting on the owner to supply the capture; swap LUMEN_VISUAL in src/lib/lumen.ts).

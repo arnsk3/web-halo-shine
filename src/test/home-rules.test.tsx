@@ -22,8 +22,8 @@ describe("homepage honesty rules", () => {
     for (const li of items) expect(li.textContent).toMatch(/program outcome|program scope|team outcome|my direct contribution/i);
   });
 
-  it("uses the track-neutral enterprise AI adoption statement in the main heading", () => {
+  it("uses the single Forward-Deployed AI Product Engineer title in the main heading", () => {
     renderHome();
-    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("I make enterprise AI usable, accessible, and adoptable in regulated environments.");
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toMatch(/^Forward-Deployed AI Product Engineer/);
   });
 });
