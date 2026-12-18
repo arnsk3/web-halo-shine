@@ -221,6 +221,7 @@ export default function EnterpriseHome() {
             <div>
               <p className="mb-4 font-mono text-xs font-semibold uppercase tracking-widest text-[rgb(var(--c-accent-on-dark))]">Senthil Nagappan · Forward-Deployed AI Product Engineer</p>
               <h1 className="max-w-4xl font-display text-4xl font-bold leading-tight sm:text-5xl">Forward-Deployed AI Product Engineer for complex, regulated workflows</h1>
+              <p className="mt-6 max-w-3xl text-lg font-semibold leading-relaxed text-[rgb(var(--c-accent-on-dark))] sm:text-xl">18+ years in enterprise UX, accessibility &amp; Human Factors — now forward-deploying AI into regulated workflows.</p>
               <p className="mt-6 max-w-3xl text-lg font-bold sm:text-xl">I make enterprise AI adoptable in regulated, high-consequence environments.</p>
               <p className="mt-3 max-w-3xl text-base leading-relaxed sm:text-lg">I work with enterprise teams to turn operational problems into AI systems that fit real workflows. I bring experience in enterprise UX, accessibility, and Human Factors to discovery, prototyping, integration, evaluation, and deployment—so solutions are usable and operationally ready, not just technically plausible.</p>
               <a href="#senior-fde-fit" className="mt-5 inline-flex min-h-11 w-fit items-center rounded-full border border-[rgb(var(--c-accent-on-dark)/0.5)] px-4 text-sm font-semibold text-[rgb(var(--c-paper))] hover:bg-[rgb(var(--c-primary))]">Role focus: Senior Forward Deployed Engineer · Enterprise Platforms & AI Transformation</a>
