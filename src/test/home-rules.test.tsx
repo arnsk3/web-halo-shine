@@ -22,8 +22,8 @@ describe("homepage honesty rules", () => {
     for (const li of items) expect(li.textContent).toMatch(/program outcome|program scope|team outcome|my direct contribution/i);
   });
 
-  it("uses the single Forward-Deployed AI Product Engineer title in the main heading", () => {
+  it("uses the shared enterprise AI and human-centered systems headline", () => {
     renderHome();
-    expect(screen.getByRole("heading", { level: 1 }).textContent).toMatch(/^Forward-Deployed AI Product Engineer/);
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("I build enterprise AI and human-centered systems that work in regulated environments.");
   });
 });

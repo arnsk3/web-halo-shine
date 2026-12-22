@@ -1,4 +1,5 @@
 import EnterpriseHome from "@/components/EnterpriseHome";
+import { workHref, type WorkFilter } from "@/lib/portfolio-tracks";
 import { useState, useEffect, useRef, ReactNode } from "react";
 import { Link, Navigate, useLocation, useNavigate as useRouterNavigate } from "react-router-dom";
 import personaDeveloper from "@/assets/persona-developer.jpg";
@@ -179,23 +180,16 @@ function FadeIn({ children, delay = 0, className = "" }: FadeInProps) {
 type PageId = "home" | "brand" | "about" | "approach" | "resume" | "contact" | "case" | "lab" | "governance" | "writing" | "oversight" | "ssadeploy" | "lumen";
 
 function Nav({ page, setPage }: { page: PageId; setPage: (p: PageId) => void }) {
-  // Top-level sections follow the forward-deployed narrative order.
-  const sectionLinks: { id: string; label: string }[] = [
-    { id: "ssa-case", label: "Work" },
-    { id: "the-loop", label: "FDE Approach" },
+  const { search } = useLocation();
+  const sectionLinks: { filter: WorkFilter; label: string }[] = [
+    { filter: "all", label: "Work" },
+    { filter: "ai", label: "Forward-Deployed AI" },
+    { filter: "ux", label: "UX & Human Factors" },
   ];
   const tailLinks: { id: PageId; label: string }[] = [
     { id: "about", label: "About" },
     { id: "contact", label: "Contact" },
   ];
-  const goSection = (id: string) => {
-    setPage("home");
-    requestAnimationFrame(() =>
-      requestAnimationFrame(() =>
-        id === "top" ? window.scrollTo({ top: 0, behavior: "smooth" }) : document.getElementById(id)?.scrollIntoView({ behavior: "smooth" })
-      )
-    );
-  };
   const linkClass = (active: boolean) =>
     `inline-flex items-center whitespace-nowrap min-h-[44px] px-2.5 sm:px-3 py-1.5 rounded-md text-sm transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--c-primary))] focus-visible:ring-offset-2 ${
       active
@@ -225,10 +219,10 @@ function Nav({ page, setPage }: { page: PageId; setPage: (p: PageId) => void }) 
         </button>
         <ul className="flex flex-nowrap sm:flex-wrap overflow-x-auto sm:overflow-visible justify-start sm:justify-end gap-0.5 sm:gap-1 list-none m-0 p-0 max-w-full [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
           {sectionLinks.map((l) => (
-            <li key={l.id}>
-              <button onClick={() => goSection(l.id)} className={linkClass(false)}>
+            <li key={l.filter}>
+              <Link to={workHref(l.filter, search)} className={linkClass(false)}>
                 {l.label}
-              </button>
+              </Link>
             </li>
           ))}
           {tailLinks.map((l) => (
@@ -928,6 +922,7 @@ function Home({
                 </div>
 
                 <div className="flex-1 flex flex-col p-6">
+                  <p className="mb-2 text-xs font-semibold text-[rgb(var(--c-accent-on-light))]">Track: {s.track}</p>
                   <h3 className="font-bold text-[rgb(var(--c-ink))] text-lg mb-1.5 leading-snug">
                     {s.title}
                   </h3>
@@ -5262,6 +5257,7 @@ function CaseStudy({
           <p className="text-[rgb(var(--c-accent-on-dark))] text-xs font-semibold tracking-[2px] uppercase mb-3">
             {study.tag}
           </p>
+          <p className="mb-3 text-sm font-semibold text-[rgb(var(--c-paper))]">Track: {study.track}</p>
           <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight mb-4 tracking-tight">
             {study.title}
           </h1>
@@ -6879,7 +6875,7 @@ function Contact() {
           Available for new opportunities
         </div>
         <h1 className="text-3xl font-extrabold text-[rgb(var(--c-ink))] tracking-tight mb-2">
-          Get in Touch
+          Hiring for a Forward-Deployed AI, UX, Human Factors, or AI Governance role? Let's talk.
         </h1>
         <p className="text-[rgb(var(--c-copy))] text-base leading-relaxed mb-8 max-w-2xl">
            Open to Forward-Deployed AI Product Engineer and AI systems roles — with AI governance
@@ -7379,6 +7375,7 @@ function InHouseLab({
                   </span>
                 </div>
                 <div className="flex-1 flex flex-col p-5">
+                  <p className="mb-2 text-xs font-semibold text-[rgb(var(--c-accent-on-light))]">Track: {s.track}</p>
                   <div className="flex items-center gap-2 mb-2 flex-wrap">
                     <span className="text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded-full bg-[rgb(var(--c-tint-100))] text-[rgb(var(--c-accent-on-light))] border border-[rgb(var(--c-primary)/0.2)]">
                       Concept

@@ -247,6 +247,7 @@ export default function AIGovernanceCaseStudy({ onHome }: { onHome: () => void }
           <p className="text-[rgb(var(--c-accent-on-dark))] text-xs font-semibold tracking-[2px] uppercase mb-3">
             In-house governance framework · NDA-safe synthesis
           </p>
+          <p className="mb-3 text-sm font-semibold text-[rgb(var(--c-paper))]">Track: AI / FDE</p>
           <h1 className="max-w-4xl text-3xl sm:text-5xl font-extrabold leading-tight mb-5">
             Designing the Last Mile of AI Governance
           </h1>

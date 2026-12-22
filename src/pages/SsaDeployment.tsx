@@ -155,6 +155,7 @@ export default function SsaDeployment({ onHome }: { onHome: () => void }) {
           <p className="inline-flex items-center gap-2 text-[rgb(var(--c-accent-on-dark))] text-xs font-semibold tracking-[3px] uppercase mb-5 rounded-full border border-[rgb(var(--c-paper)/0.15)] bg-[rgb(var(--c-paper)/0.05)] backdrop-blur px-4 py-1.5">
             Flagship Forward-Deployed Case Study
           </p>
+          <p className="mb-3 text-sm font-semibold text-[rgb(var(--c-paper))]">Track: Both</p>
           <h1 className="font-display text-3xl sm:text-4xl font-extrabold leading-[1.15] mb-4 tracking-tight">
             AI-Powered Accessibility &amp; Compliance System at Enterprise Scale
           </h1>

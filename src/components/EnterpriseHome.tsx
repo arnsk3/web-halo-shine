@@ -1,11 +1,11 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 import {
   Search, Hammer, Plug, Gauge, Rocket, RefreshCw, Users, ShieldCheck, Accessibility, Eye, Scale,
   FileText, Layers, Database, Bot, CheckCircle2, MonitorSmartphone, Mail, Linkedin, Download,
 } from "lucide-react";
 import SectionIndex from "./SectionIndex";
-import RoleMatcher from "./RoleMatcher";
+import { PathChooser, PortfolioWork, UxResearchApproach } from "./PortfolioPaths";
 import SeniorFdeRoleFit from "./SeniorFdeRoleFit";
 import imgSsa from "@/assets/case-ssa.jpg";
 import imgBbh from "@/assets/case-bestbuy.jpg";
@@ -178,6 +178,7 @@ function CaseBlock({ id, n, label, org, title, problem, built, outcome, qual, fl
         <div>
           <SectionIndex n={n} label={label} />
           <Badge>Shipped client work · {org}</Badge>
+          <p className="mt-3 text-xs font-semibold text-[rgb(var(--c-accent-on-light))]">Track: {id === "ssa-case" ? "Both" : "UX / HFE"}</p>
           <h2 id={`${id}-h`} className="mt-3 font-display text-3xl font-bold text-[rgb(var(--c-ink))]">{title}</h2>
           <dl className="mt-6 grid gap-4 text-[rgb(var(--c-copy))]">
             <div><dt className="font-semibold text-[rgb(var(--c-ink))]">Problem</dt><dd className="m-0">{problem}</dd></div>
@@ -211,6 +212,13 @@ const TIMELINE2 = [
 ];
 
 export default function EnterpriseHome() {
+  const location = useLocation();
+  useEffect(() => {
+    if (location.hash !== "#work" || location.state?.manualWorkFilter) return;
+    const heading = document.getElementById("work-heading");
+    document.getElementById("work")?.scrollIntoView({ behavior: "auto" });
+    heading?.focus({ preventScroll: true });
+  }, [location.key, location.hash, location.state]);
   return (
     <>
       {/* 1. Hero */}
@@ -219,14 +227,14 @@ export default function EnterpriseHome() {
         <div className={`${WRAP} relative py-14 sm:py-20`}>
           <div className="grid items-center gap-10 lg:grid-cols-[3fr_2fr]">
             <div>
-              <p className="mb-4 font-mono text-xs font-semibold uppercase tracking-widest text-[rgb(var(--c-accent-on-dark))]">Senthil Nagappan · Forward-Deployed AI Product Engineer</p>
-              <h1 className="max-w-4xl font-display text-4xl font-bold leading-tight sm:text-5xl">Forward-Deployed AI Product Engineer for complex, regulated workflows</h1>
-              <p className="mt-6 max-w-3xl text-lg font-semibold leading-relaxed text-[rgb(var(--c-accent-on-dark))] sm:text-xl">18+ years in enterprise UX, accessibility &amp; Human Factors — now forward-deploying AI into regulated workflows.</p>
+              <p className="mb-4 font-mono text-xs font-semibold uppercase tracking-widest text-[rgb(var(--c-accent-on-dark))]">Senthil Nagappan · Enterprise AI &amp; Human-Centered Systems</p>
+              <h1 className="max-w-4xl font-display text-4xl font-bold leading-tight sm:text-5xl">I build enterprise AI and human-centered systems that work in regulated environments.</h1>
+              <p className="mt-6 max-w-3xl text-lg font-semibold leading-relaxed text-[rgb(var(--c-accent-on-dark))] sm:text-xl">Forward-Deployed AI Engineer · Human Systems &amp; UX Leader — 18+ years across healthcare, federal, and enterprise.</p>
               <p className="mt-6 max-w-3xl text-lg font-bold sm:text-xl">I make enterprise AI adoptable in regulated, high-consequence environments.</p>
               <p className="mt-3 max-w-3xl text-base leading-relaxed sm:text-lg">I work with enterprise teams to turn operational problems into AI systems that fit real workflows. I bring experience in enterprise UX, accessibility, and Human Factors to discovery, prototyping, integration, evaluation, and deployment—so solutions are usable and operationally ready, not just technically plausible.</p>
-              <a href="#senior-fde-fit" className="mt-5 inline-flex min-h-11 w-fit items-center rounded-full border border-[rgb(var(--c-accent-on-dark)/0.5)] px-4 text-sm font-semibold text-[rgb(var(--c-paper))] hover:bg-[rgb(var(--c-primary))]">Role focus: Senior Forward Deployed Engineer · Enterprise Platforms & AI Transformation</a>
+              <a href="#paths-heading" className="mt-5 inline-flex min-h-11 w-fit items-center rounded-full border border-[rgb(var(--c-accent-on-dark)/0.5)] px-4 text-sm font-semibold text-[rgb(var(--c-paper))] hover:bg-[rgb(var(--c-primary))]">Explore Forward-Deployed AI and UX / Human Factors</a>
               <div className="mt-5 flex flex-wrap items-center gap-3">
-                <a href="#ssa-case" className="inline-flex min-h-11 items-center rounded-md bg-[rgb(var(--c-paper))] px-6 font-semibold text-[rgb(var(--c-primary))] hover:bg-[rgb(var(--c-tint-100))]">View my work</a>
+                <Link to="/#work" className="inline-flex min-h-11 items-center rounded-md bg-[rgb(var(--c-paper))] px-6 font-semibold text-[rgb(var(--c-primary))] hover:bg-[rgb(var(--c-tint-100))]">View my work</Link>
                 <a href="/Senthil_Nagappan_Resume.pdf" download className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[rgb(var(--c-accent-on-dark))] px-6 font-semibold hover:bg-[rgb(var(--c-primary))]"><Download aria-hidden="true" className="h-4 w-4" />Download résumé (PDF)</a>
                 <a href="#hire-cta" className="inline-flex min-h-11 items-center gap-2 px-2 font-semibold underline underline-offset-4"><Mail aria-hidden="true" className="h-4 w-4" />Contact me</a>
               </div>
@@ -236,6 +244,8 @@ export default function EnterpriseHome() {
           <Pipeline />
         </div>
       </header>
+
+      <PathChooser />
 
       {/* 2. Proof points */}
       <section aria-labelledby="proof-heading" className="bg-[rgb(var(--c-primary))] py-12 text-[rgb(var(--c-paper))]">
@@ -259,7 +269,7 @@ export default function EnterpriseHome() {
         <p className={`${WRAP} font-display text-xl font-bold leading-snug sm:text-2xl`}>18+ years deploying in FDA 510(k), Section 508, and FISMA environments — I make enterprise AI adoptable where reliability, accessibility, and auditability are non-negotiable.</p>
       </section>
 
-      <RoleMatcher />
+      <PortfolioWork />
       <SeniorFdeRoleFit />
 
       <div className={`${WRAP} bg-[rgb(var(--c-paper))] pt-10`}><Divider label="Shipped Client Work" /></div>
@@ -292,6 +302,7 @@ export default function EnterpriseHome() {
               <li key={p.name} className="flex flex-col rounded-2xl border-2 border-dashed border-[rgb(var(--c-primary)/0.4)] bg-[rgb(var(--c-paper))] p-6">
                 <img src={LAB_IMG[p.name.split(" ")[0]]} alt="" loading="lazy" className="-mx-6 -mt-6 mb-4 aspect-[16/9] w-[calc(100%+3rem)] max-w-none rounded-t-2xl object-cover" />
                 <Badge tone="lab">{p.status}</Badge>
+                <p className="mt-3 text-xs font-semibold text-[rgb(var(--c-accent-on-light))]">Track: {p.name.startsWith("Accessible") ? "Both" : "AI / FDE"}</p>
                 <h3 className="mt-3 font-display text-xl font-bold text-[rgb(var(--c-ink))]">{p.name}</h3>
                 <figure className="mt-4 rounded-xl bg-[rgb(var(--c-tint-100))] p-4">
                   <ol aria-hidden="true" className="flex list-none flex-col gap-1 p-0">
@@ -330,6 +341,7 @@ export default function EnterpriseHome() {
 
       {/* 6. Capabilities + loop */}
       <Loop />
+      <UxResearchApproach />
       <section aria-labelledby="caps-heading" className="bg-[rgb(var(--c-tint-50))] pb-14">
         <div className={WRAP}>
           <h2 id="caps-heading" className="font-display text-2xl font-bold text-[rgb(var(--c-ink))]">Technical capabilities, with the work that shows them</h2>
@@ -413,7 +425,7 @@ export default function EnterpriseHome() {
         <NodeMotif className="text-[rgb(var(--c-accent-on-dark))]" />
         <div className={`${WRAP} relative`}>
           <SectionIndex n="09" label="Contact" tone="dark" />
-          <h2 id="cta-heading" className="font-display text-3xl font-bold">Hiring for a Senior FDE or enterprise AI platform role?</h2>
+          <h2 id="cta-heading" className="font-display text-3xl font-bold">Hiring for a Forward-Deployed AI, UX, Human Factors, or AI Governance role? Let's talk.</h2>
           <p className="mt-3 max-w-3xl">I'm pursuing Senior Forward Deployed Engineer, Forward-Deployed AI, and AI systems opportunities involving enterprise platform transformation, intelligent automation, and complex operational workflows.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="#ssa-case" className="inline-flex min-h-11 items-center rounded-md bg-[rgb(var(--c-paper))] px-6 font-semibold text-[rgb(var(--c-primary))]">Read the SSA accessibility-automation case study</a>

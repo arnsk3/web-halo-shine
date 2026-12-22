@@ -1,4 +1,5 @@
 /* Case-study content data, extracted from Index.tsx. */
+import type { PortfolioTrack } from "./portfolio-tracks";
 import caseWcagtool from "@/assets/case-wcagtool.jpg";
 import caseGe from "@/assets/case-ge.jpg";
 import caseSsa from "@/assets/case-ssa.jpg";
@@ -14,6 +15,7 @@ export type Metric = { value: string; label: string };
 export type Section = { heading: string; content: string };
 export type CaseStudyType = {
   id: string;
+  track: PortfolioTrack;
   tag: string;
   title: string;
   subtitle: string;
@@ -35,6 +37,7 @@ export type CaseStudyType = {
 export const CASE_STUDIES: CaseStudyType[] = [
   {
     id: "wcagtool",
+    track: "Both",
     tag: "In-House Product · WCAG 2.2 AAA · Accessibility",
     title: "WCAG AI Remediation Suite — Engine Checking A–AAA Criteria, with AI Suggestions, Visual Cues & Fixes",
     subtitle:
@@ -107,6 +110,7 @@ export const CASE_STUDIES: CaseStudyType[] = [
   },
   {
     id: "trustlens",
+    track: "AI / FDE",
     tag: "In-House AI Product · NIST AI RMF · EU AI Act · Governance",
     title: "TrustLens — AI Governance & Model-Risk Command Center",
     subtitle:
@@ -196,6 +200,7 @@ export const CASE_STUDIES: CaseStudyType[] = [
   },
   {
     id: "clinicalai",
+    track: "Both",
     tag: "In-House AI Product · Clinical Decision-Support · Explainable AI",
     title: "Clarity — Explainable Clinical AI Decision-Support",
     subtitle:
@@ -284,6 +289,7 @@ export const CASE_STUDIES: CaseStudyType[] = [
   },
   {
     id: "ge",
+    track: "Both",
     tag: "Design System · Unified Visual Language · Accessible Experiences",
     title: "Forward Deployed Human Factors & AI System Implementation for Enterprise Health Platforms",
     subtitle:
@@ -360,6 +366,7 @@ export const CASE_STUDIES: CaseStudyType[] = [
   },
   {
     id: "ssa",
+    track: "Both",
     tag: "Federal Production · LLM in CI/CD · Systems Integration at Scale",
     title: "Forward Deployed AI Accessibility Automation & Design System Engineering for a 50M+ User Federal Platform",
     subtitle:
@@ -430,6 +437,7 @@ export const CASE_STUDIES: CaseStudyType[] = [
   },
   {
     id: "bestbuy",
+    track: "UX / HFE",
     tag: "Consumer · Human Factors · Digital Brand Experience · Mobile-First",
     title: "Production Human Systems Engineering for a Consumer Health & Safety Platform (1M+ Users)",
     subtitle:
@@ -510,6 +518,7 @@ export const CASE_STUDIES: CaseStudyType[] = [
   },
   {
     id: "samhsa",
+    track: "UX / HFE",
     tag: "Federal · $130M Portfolio · 7 Years",
     title: "$130M Federal Behavioral Health Program",
     subtitle:
@@ -602,6 +611,7 @@ export const CASE_STUDIES: CaseStudyType[] = [
   },
   {
     id: "sentinel",
+    track: "AI / FDE",
     tag: "In-House AI Product · Agentic AI Safety · Red-Team Evaluation",
     title: "Sentinel — Guardrails & Red-Team Console for Agentic AI",
     subtitle:
@@ -684,6 +694,7 @@ export const CASE_STUDIES: CaseStudyType[] = [
   },
   {
     id: "lumen",
+    track: "AI / FDE",
     tag: "In-House AI Product · RAG Transparency · Source-Grounding UX",
     title: "Lumen — Source-Grounding & Transparency UX for Enterprise Knowledge AI",
     subtitle:
@@ -767,6 +778,7 @@ export const CASE_STUDIES: CaseStudyType[] = [
   },
   {
     id: "revcycle",
+    track: "AI / FDE",
     tag: "In-House AI Product · Healthcare Revenue Cycle · Human-in-the-Loop",
     title: "RevAssist — AI-Assisted Revenue Cycle & Reimbursement Workspace",
     subtitle:

@@ -41,6 +41,7 @@ export default function LumenCaseStudy() {
         </nav>
         <span className="inline-block rounded-md border-2 border-dashed border-[rgb(var(--c-primary)/0.5)] px-3 py-1 font-mono text-xs font-bold uppercase text-[rgb(var(--c-primary))]">{status} · self-directed · not client work</span>
         <h1 className="mt-4 max-w-4xl font-display text-4xl font-bold leading-tight">Lumen — Human-Centered Enterprise Knowledge Assistant</h1>
+        <p className="mt-3 text-sm font-semibold text-[rgb(var(--c-accent-on-light))]">Track: AI / FDE</p>
         <p className="mt-3 max-w-3xl text-[rgb(var(--c-copy))]">My own project. Not a production deployment; no customers, users or adoption are claimed.</p>
         <ul aria-label="Technologies" className="mt-5 flex list-none flex-wrap gap-2 p-0">{TAGS.map((t) => <li key={t} className="rounded-md bg-[rgb(var(--c-tint-100))] px-2 py-1 text-xs font-semibold text-[rgb(var(--c-accent-on-light))]">{t}</li>)}</ul>
         <div className="mt-6 flex flex-wrap gap-3"><LinkButton href={LUMEN_LINKS.demo} label="Live demo" Icon={ExternalLink} /><LinkButton href={LUMEN_LINKS.repo} label="View code (GitHub)" Icon={Code2} /></div>
