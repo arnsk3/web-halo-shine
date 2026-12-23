@@ -24,6 +24,6 @@
 
 - [ ] Replace the Lumen concept illustration with a real screenshot of the running app (blocked: waiting on the owner to supply the capture; swap LUMEN_VISUAL in src/lib/lumen.ts).
 
-- [ ] Reorganize the shared hero, equal path cards, track-filtered Work, navigation, and dual contact headline.
-- [ ] Add a parallel UX/research approach without changing existing evidence or claims.
-- [ ] Test filter rules and check keyboard operation, mobile reflow, contrast, and preserved evidence.
+- [x] Reorganize the shared hero, equal path cards, track-filtered Work, navigation, and dual contact headline.
+- [x] Add a parallel UX/research approach without changing existing evidence or claims.
+- [x] Test filter rules and check keyboard operation, mobile reflow, contrast, and preserved evidence.
